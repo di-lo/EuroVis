@@ -1,6 +1,7 @@
 # EuroVis - Eurovision Voting Visualizations (2016–2023)
 
 An interactive data visualization exploring how **jury votes and public televotes differ across countries** in the Eurovision Song Contest.
+Our website: https://di-lo.github.io/EuroVis/
 
 ---
 
@@ -145,4 +146,4 @@ This visualization helps uncover:
 ## Authors
 
 EuroVis Team  
-COMP 4462 Data Visualization Project
+COMP 4462 Data Visualization Project - Hong Kong University Science and Technology
